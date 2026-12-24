@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fffaf1" />
+    <meta
+      name="description"
+      content="Pick a subject, choose a game, and make learning your new favorite thing."
+    />
+    <title>Brightside — little games, big brain</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Brightside home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>bright<span class="brand-accent">side</span></span>
+      </a>
+      <div class="topbar-right">
+        <span class="tiny-sparkle" aria-hidden="true">✦</span>
+        <span>Curiosity looks good on you</span>
+        <span class="avatar" aria-label="Your profile">🦊</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR DAILY BRAIN BREAK</div>
+          <h1>A little play.<br /><span>A lot of</span> <em>“aha!”</em></h1>
+          <p>Pick a subject, choose your kind of game, and see what you know.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <span class="art-sun"></span>
+          <span class="art-star star-one">✦</span>
+          <span class="art-star star-two">✳</span>
+          <span class="art-book">📚</span>
+          <span class="art-pencil">✏️</span>
+          <span class="art-note">you’ve<br />got this!</span>
+        </div>
+      </section>
+
+      <section class="play-section" aria-labelledby="subject-heading">
+        <div class="section-heading">
+          <div>
+            <div class="step-label"><span>01</span> PICK YOUR PLAYGROUND</div>
+            <h2 id="subject-heading">What are we curious about?</h2>
+          </div>
+          <div class="mini-stats" aria-label="Your stats">
+            <span class="stat-icon">⚡</span>
+            <span><strong id="total-correct">0</strong><small> correct answers</small></span>
+          </div>
+        </div>
+
+        <div class="subject-tabs" role="tablist" aria-label="Quiz subjects">
+          <button class="subject-tab active" role="tab" aria-selected="true" data-subject="math"><span>➗</span> Math</button>
+          <button class="subject-tab" role="tab" aria-selected="false" data-subject="english"><span>✍️</span> English</button>
+          <button class="subject-tab" role="tab" aria-selected="false" data-subject="history"><span>🏛️</span> History</button>
+          <button class="subject-tab" role="tab" aria-selected="false" data-subject="computer"><span>💻</span> Computer</button>
+          <button class="subject-tab" role="tab" aria-selected="false" data-subject="arts"><span>🎨</span> Arts</button>
+          <button class="subject-tab" role="tab" aria-selected="false" data-subject="stem"><span>🧪</span> STEM</button>
+        </div>
+
+        <div class="game-layout">
+          <aside class="game-picker" aria-label="Choose a game">
+            <div class="step-label"><span>02</span> CHOOSE YOUR GAME</div>
+            <button class="game-option active" data-mode="classic">
+              <span class="game-icon classic-icon">🎯</span>
+              <span class="game-option-copy"><strong>Quick Quiz</strong><small>5 questions · No rush</small></span>
+              <span class="option-arrow">›</span>
+            </button>
+            <button class="game-option" data-mode="sprint">
+              <span class="game-icon sprint-icon">⏱️</span>
+              <span class="game-option-copy"><strong>60-Second Sprint</strong><small>Beat the clock!</small></span>
+              <span class="option-arrow">›</span>
+            </button>
+            <button class="game-option" data-mode="flashcards">
+              <span class="game-icon flash-icon">🃏</span>
+              <span class="game-option-copy"><strong>Flashcards</strong><small>Flip &amp; remember</small></span>
+              <span class="option-arrow">›</span>
+            </button>
+            <button class="game-option" data-mode="battle">
+              <span class="game-icon battle-icon">⚔️</span>
+              <span class="game-option-copy"><strong>Monster Battle</strong><small>Pick a hero &amp; battle!</small></span>
+              <span class="option-arrow">›</span>
+            </button>
+            <button class="game-option" data-mode="challenge">
+              <span class="game-icon challenge-icon">🎮</span>
+              <span class="game-option-copy"><strong>Number Dash</strong><small>Quick number puzzles!</small></span>
+              <span class="option-arrow">›</span>
+            </button>
+            <div class="picker-tip"><span>💡</span><p><strong>Little tip</strong><br />Every answer is a chance to learn something new.</p></div>
+          </aside>
+
+          <section class="quiz-card" aria-live="polite" aria-label="Quiz game">
+            <div class="quiz-topline">
+              <span class="quiz-subject-pill" id="quiz-subject-pill">➗ MATH</span>
+              <span class="question-count" id="question-count">READY WHEN YOU ARE</span>
+            </div>
+            <div class="progress-track" aria-label="Quiz progress"><span id="progress-fill"></span></div>
+
+            <div class="quiz-content" id="quiz-content"></div>
+          </section>
+        </div>
+      </section>
+
+      <footer>
+        <span>Made for curious minds <span class="footer-heart">♥</span></span>
+        <span>Take a breath. You’re doing great.</span>
+      </footer>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
